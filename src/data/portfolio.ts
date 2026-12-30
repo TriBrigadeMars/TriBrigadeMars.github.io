@@ -135,9 +135,9 @@ export const PROJECTS: ProjectCaseStudy[] = [
     problem:
       'Researchers, advocates, and policy staff need to compare proposed and enacted federal and state Title IX rules across both connected and offline environments.',
     roleApproach:
-      'Independent work sample engineered from one codebase as a hosted Next.js 15 and PostgreSQL web app and an offline desktop shell via embedded PGlite, Electron, and Rust/Tauri v2.',
+      'Independent work sample built from one codebase. It runs as a hosted Next.js 15 and PostgreSQL web app and as an offline desktop shell via embedded PGlite, Electron, and Rust/Tauri v2.',
     verifiedOutcome:
-      'Supports dual web and local offline statutory comparison with local Unix-socket / PGlite storage; source repository published on GitHub.',
+      'Supports dual web and local offline statutory comparison with local Unix-socket / PGlite storage. The source repository is published on GitHub.',
     tags: ['Next.js 15', 'PostgreSQL / PGlite', 'Tauri v2 / Electron', 'Title IX'],
     ctaLabel: 'View Repository',
     ctaHref: 'https://github.com/TriBrigadeMars/titleix-policy-tracker',
@@ -156,7 +156,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     problem:
       'Practitioners adopting AI tools without software backgrounds face risks of citation errors, accessibility gaps, and eroded educator voice.',
     roleApproach:
-      'Independent workshop sample ("AI for Good, From a Non-Coder\'s Desk") detailing offline sandboxes, a 52-page Canvas LMS course rebuild, a 6-step voice guard, and 3-critic visual audits.',
+      'Independent workshop sample: "AI for Good, From a Non-Coder\'s Desk". It details offline sandboxes, a 52-page Canvas LMS course rebuild, a 6-step voice guard, and 3-critic visual audits.',
     verifiedOutcome:
       'Documents stage-gated course QA, read-only file hygiene controls, and 12 annotated slide walkthroughs in the interactive Curriculum Lab.',
     tags: ['Canvas LMS / IMSCC', '3-Critic QA', 'WCAG 2.2 AA', 'Public Sans'],
@@ -178,7 +178,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     roleApproach:
       'Independent work sample built as a local-first desktop app comparing structured documents against target competency requirements via a local Ollama LLM instance.',
     verifiedOutcome:
-      'Demonstrates offline plain-language alignment and competency comparison with zero sensitive data sent to external cloud APIs; source repository published on GitHub.',
+      'Demonstrates offline plain-language alignment and competency comparison with zero sensitive data sent to external cloud APIs. The source repository is published on GitHub.',
     tags: ['Data Governance', 'Plain Language', 'Ollama', 'Local LLMs'],
     ctaLabel: 'View Source Code',
     ctaHref: 'https://github.com/TriBrigadeMars/resume-tailor',
@@ -198,7 +198,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     roleApproach:
       'Independent work sample built in Java on the Android SDK using enterprise LockTask mode to lock devices into single-purpose clinical and survey interfaces.',
     verifiedOutcome:
-      'Provides tamper-resistant hardware lockdown keeping point-of-care field devices confined to approved workflows; repository published on GitHub.',
+      'Provides tamper-resistant hardware lockdown keeping point-of-care field devices confined to approved workflows. The repository is published on GitHub.',
     tags: ['Android SDK', 'Java', 'LockTask API', 'Clinical Intake'],
     ctaLabel: 'View Repository',
     ctaHref: 'https://github.com/TriBrigadeMars/Android-Kiosk-Lock-Task-App',
@@ -218,7 +218,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     roleApproach:
       'Independent work sample implemented in Python as a cross-environment synchronization utility tracking and aligning reproducible workstation states.',
     verifiedOutcome:
-      'Maintains deterministic, auditable environment configurations across isolated workstations; source repository published on GitHub.',
+      'Maintains deterministic, auditable environment configurations across isolated workstations. The source repository is published on GitHub.',
     tags: ['Process Standardization', 'Auditability', 'Python'],
     ctaLabel: 'View Repository',
     ctaHref: 'https://github.com/TriBrigadeMars/hermes-profile-sync',
@@ -238,7 +238,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     roleApproach:
       'Independent work sample wrapping the open-source Open Notebook stack in a self-contained Windows Electron installer bundling Python 3.12, Node.js, SurrealDB, and Docling.',
     verifiedOutcome:
-      'Enables zero-Docker desktop installation and multi-model grounded synthesis via Ollama or LM Studio with local SurrealDB storage; source published on GitHub.',
+      'Enables zero-Docker desktop installation and multi-model grounded synthesis via Ollama or LM Studio with local SurrealDB storage. The source is published on GitHub.',
     tags: ['Electron', 'SurrealDB', 'Docling', 'Grounded RAG'],
     ctaLabel: 'View Repository',
     ctaHref: 'https://github.com/TriBrigadeMars/Office-Equity-Open-Notebook',
@@ -258,7 +258,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     roleApproach:
       'Independent work sample creating a configuration-only synchronization framework with dry-run merging across T3 Code Nightly, LM Studio Bionic, Antigravity, Claude Code, Codex, and Hermes.',
     verifiedOutcome:
-      'Maintains multi-harness parity with secret-free config templates and zero vendored session databases; repository published on GitHub.',
+      'Maintains multi-harness parity with secret-free config templates and zero vendored session databases. The repository is published on GitHub.',
     tags: ['Multi-Harness Sync', 'LM Studio Bionic', 'Guardrails'],
     ctaLabel: 'View Repository',
     ctaHref: 'https://github.com/TriBrigadeMars/t3-code-master-config',
@@ -275,11 +275,11 @@ export const EXPERIENCES: ExperienceItem[] = [
     bullets: [
       {
         before:
-          'Serve as a technical and regulatory resource for campus leadership and medical providers, translating complex statutory mandates (Title VII, Title IX, ADA) into plain-language educational curricula and accessible digital resources.',
+          'Serve as a technical and regulatory resource for campus leadership and medical providers. Translate complex statutory mandates (Title VII, Title IX, ADA) into plain-language educational curricula and accessible digital resources.',
       },
       {
         before:
-          'Utilize SQL queries and Tableau dashboards to analyze quantitative employee records and produce recurring Title VII compliance reports for institutional leadership.',
+          'Use SQL queries and Tableau dashboards to analyze quantitative employee records and produce recurring Title VII compliance reports for institutional leadership.',
       },
       {
         before:
@@ -302,7 +302,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     bullets: [
       {
         before:
-          'Informed and engaged community members on local policy issues; conducted structured perception surveys and field intake.',
+          'Informed and engaged community members on local policy issues. Conducted structured perception surveys and field intake.',
       },
       {
         before:
@@ -321,7 +321,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     bullets: [
       {
         before:
-          'Acted as Project Director for the California Department of Public Health funded program \u201cMobilizing Youth to Nix Tobacco\u201d (MYNT), managing end-to-end grant compliance, evaluation deliverables, and statutory reporting.',
+          'Acted as Project Director for the California Department of Public Health funded program \u201cMobilizing Youth to Nix Tobacco\u201d (MYNT). Managed end-to-end grant compliance, evaluation deliverables, and statutory reporting.',
       },
       {
         before:
