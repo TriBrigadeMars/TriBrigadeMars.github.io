@@ -103,7 +103,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Why Workplace Norms Matter',
         'Sets psychological safety foundation during high-volume student registration and financial aid cycles.',
         'Connects everyday operational queue friction to Edmondson (1999) team psychological safety so staff view norms as workflow infrastructure rather than abstract policy.',
-        '13.333 x 7.5 in widescreen canvas; >= 18pt body text; <= 40 words per slide face.',
+        '13.333 x 7.5 in widescreen canvas. >= 18pt body text. <= 40 words per slide face.',
       ),
       slide(
         'fa-day1',
@@ -119,7 +119,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Four Types of Workplace Conflict',
         'Diagnostic framework distinguishing Task, Process, Status, and Relationship conflict.',
         'Highlights Jehn & Bendersky (2003) and Lamm et al. (2020): task/process disagreements can sharpen operations when respectful, whereas status/relationship friction erodes trust.',
-        'Paired with deterministic conflict_four_types.svg; acronyms (SAP) expanded at first use.',
+        'Paired with deterministic conflict_four_types.svg. Acronyms (SAP) expand at first use.',
       ),
       slide(
         'fa-day1',
@@ -127,7 +127,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Workplace Incivility and Escalation',
         'Illustrates how low-intensity incivility escalates into hostile environments when normalized.',
         'Cites Smith & Griffiths (2022) to clarify why interrupting early, low-intensity slights prevents downstream formal grievances.',
-        'Paired with escalation_spectrum.svg; high-contrast WCAG AA palette.',
+        'Paired with escalation_spectrum.svg. High-contrast WCAG AA palette.',
       ),
       slide(
         'fa-day1',
@@ -143,7 +143,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         '5 Ds of Bystander Intervention',
         'Introduces Direct, Distract, Delegate, Delay, and Document with non-confrontational entry points.',
         'Emphasizes that four of the five Ds are indirect by design so junior or non-supervisory staff never feel forced into unsafe confrontation.',
-        'Paired with five_ds_workplace.svg; clean reading order verified.',
+        'Paired with five_ds_workplace.svg. Clean reading order verified.',
       ),
       slide(
         'fa-day1',
@@ -151,7 +151,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Activity: Four-Role Case Practice',
         'Launches the 15-minute tabletop breakout across Complainant, Respondent, Witness 1, and Witness 2.',
         'Assigns seats with clear ground rules: practice options, allow passing on any role, and never re-litigate real personnel cases.',
-        'Paired with four_role_framework.svg; detailed scripts kept in speaker notes.',
+        'Paired with four_role_framework.svg. Detailed scripts kept in speaker notes.',
       ),
       slide(
         'fa-day1',
@@ -159,7 +159,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Day One Takeaways & Day Two Bridge',
         'Consolidates Day 1 lessons and previews Day 2 statutory contexts.',
         'Connects foundational norms to Day 2 focus on FMLA, ADA, PWFA accommodations, and Title VI front-counter equity.',
-        'Acronyms expanded in notes; concise takeaway bullets.',
+        'Acronyms expanded in notes. Concise takeaway bullets.',
       ),
       slide(
         'fa-day1',
@@ -182,7 +182,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Why We Are Here: Dual Team Demands',
         'Acknowledges enrollment, census, and disbursement deadline strain on student services staff.',
         'Validates real operational workload bottlenecks before introducing legal and equity standards.',
-        'Split from dense legacy slide; <= 40 words on face.',
+        'Split from dense legacy slide. <= 40 words on face.',
       ),
       slide(
         'fa-day2',
@@ -230,7 +230,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Scenario Activity: Practicing the Redirect',
         'Guides tables through Diagnose -> Select -> Craft using the 5 Ds sequence.',
         'Pairs with Activity A cards so staff rehearse both public-floor and private-office interventions.',
-        'Paired with five_ds_strip.svg; full role prompts stored in handout.',
+        'Paired with five_ds_strip.svg. Full role prompts stored in handout.',
       ),
       slide(
         'fa-day2',
@@ -277,14 +277,14 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Why Go Past a Chat Box?',
         'Contrasts ephemeral single-tab AI prompts against folder-grounded, reproducible workflows.',
         'Explains three limits of a plain chat window (amnesia, copy-paste drift, zero paper trail) vs. local checklists and repeatable checks.',
-        '100% Public Sans typography; CU Denver x Mile High Five accessible contrast.',
+        '100% Public Sans typography. CU Denver x Mile High Five accessible contrast.',
       ),
       slide(
         'gdg-ai',
         'gdg-slide-03',
         'How I Keep People Safe',
         'Draws the bright data-governance boundary between institutional work tools and after-hours sandboxes.',
-        'Private cases, PII, and credentials stay strictly inside approved work systems; off-hours learning uses public studies or synthetic scenarios.',
+        'Private cases, PII, and credentials stay strictly inside approved work systems. Off-hours learning uses public studies or synthetic scenarios.',
         '50/50 navy/snow contrast split with explicit data-firewall framing.',
       ),
       slide(
@@ -293,7 +293,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Four Real Projects, Plainly Mapped',
         'Overview matrix mapping 4 workflows, verification mechanisms, and final human decision gates.',
         'Demonstrates how non-developers embed scripts and independent reviewers across every educational artifact.',
-        'Tabular reading order verified; high-contrast forest-green human gate column.',
+        'Tabular reading order verified. High-contrast forest-green human gate column.',
       ),
       slide(
         'gdg-ai',
@@ -308,7 +308,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'gdg-slide-06',
         'What Worked and What Silently Failed',
         'Shares concrete error catches from verification scripts vs. manual inspection.',
-        'Verification caught 6 citation defects (1 altered study title, 5 invented initials) while manual reopening caught 220 shapes with blank alt text despite a script claiming success.',
+        'Verification caught 6 citation defects (1 altered study title, 5 invented initials). Manual reopening caught 220 shapes with blank alt text despite a script claiming success.',
         'Demonstrates skeptical audit culture: never trust a single pass without reopening the file.',
       ),
       slide(
@@ -317,7 +317,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         "Case 2: Fixing Generic 'AI Voice'",
         'Introduces the 6-step plain-text editorial board for preserving human educator tone.',
         'Drafts pass Genre Check, Pattern Counter, Voice Guard, Targeted Edit, Skeptical Reader, and Final Human Gate.',
-        'Grounded in plain-language prose research; editable without coding.',
+        'Grounded in plain-language prose research. Editable without coding.',
       ),
       slide(
         'gdg-ai',
@@ -340,7 +340,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'gdg-slide-10',
         'Scripts Check Layout. People Check Meaning.',
         'Separates deterministic script checks from irreplaceable human pedagogical judgment.',
-        'Scripts check 18pt minimums, contrast, and privacy patterns; people catch awkward page breaks, screen-reader flow, and classroom warmth.',
+        'Scripts check 18pt minimums, contrast, and privacy patterns. People catch awkward page breaks, screen-reader flow, and classroom warmth.',
         'Reinforces human-in-the-loop accountability.',
       ),
       slide(
@@ -349,7 +349,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Case 4: Knowing When to Skip AI',
         'Highlights a $0, zero-AI scheduled Python script for weekly workspace hygiene.',
         'Scans 43,802 files into a read-only Excel cleanup report with zero autonomous deletions—proving simple deterministic tools often outperform LLMs.',
-        'Read-only safety architecture; zero destructive side effects.',
+        'Read-only safety architecture. Zero destructive side effects.',
       ),
       slide(
         'gdg-ai',
@@ -357,7 +357,7 @@ export const DECKS: Record<DeckKey, DeckDefinition> = {
         'Honest Post-Mortem: What Actually Broke',
         'Documents real technical failures candidly so learners expect friction and build guardrails.',
         "Covers runaway/vanishing cron schedules, frozen COM PDF exports under 12 GB RAM, and halted long-running subagents.",
-        "Honest reporting builds practitioner trust; anchored by 'AI drafts. People decide.'",
+        "Honest reporting builds practitioner trust. Anchored by 'AI drafts. People decide.'",
       ),
       slide(
         'gdg-ai',
@@ -467,7 +467,7 @@ export const OBJECTIVES: LearningObjective[] = [
     bloom: 'understand',
     bloomLabel: '1. Understand & Identify',
     statement:
-      'Define healthy workplace norms and identify the four distinct types of workplace conflict (Task, Process, Status, Relationship), recognizing which poses the greatest systemic risk to team trust.',
+      'Define healthy workplace norms and identify the four distinct types of workplace conflict (Task, Process, Status, Relationship). Recognize which type poses the greatest systemic risk to team trust.',
     pre: 'Pre Q4 & Q5: Baseline understanding of healthy norms & 4 conflict types',
     post: 'Post Q3 & Q4: Increased norm awareness & distinguishing productive vs. toxic conflict',
     construct: 'Normative Culture & Conflict Taxonomy Literacy (Wilcoxon signed-rank)',
@@ -551,7 +551,7 @@ export const OBJECTIVES: LearningObjective[] = [
     bloom: 'navigate',
     bloomLabel: '5. Navigate & Report',
     statement:
-      'Understand the affirmative Duty to Report under Title VI, Title IX, PWFA, and ADA, navigating department leadership, Ombuds, and Office of Equity while recognizing strict anti-retaliation protections.',
+      'Understand the affirmative Duty to Report under Title VI, Title IX, PWFA, and ADA. Navigate department leadership, Ombuds, and Office of Equity, and recognize strict anti-retaliation protections.',
     pre: 'Pre Q5: Clarity on Duty to Report & anti-retaliation rules',
     post: 'Post Q7: Confidence in reporting doors & supportive measures',
     construct: 'Institutional Compliance Literacy (APS 5065)',
@@ -754,36 +754,36 @@ export const SCENARIOS: Record<ScenarioKey, ScenarioDefinition> = {
     freeze: 'FREEZE POINT — The supervisor waits for an answer. The coverage calendar is on the wall.',
     publicRoom: {
       gives: 'Social proof, multiple witnesses in earshot, and an immediate chance to reset office norms.',
-      takes: 'Denise is exposed in front of peers; awkward silence spreads if nobody redirects.',
+      takes: 'Denise is exposed in front of peers. Awkward silence spreads if nobody redirects.',
       moves:
         "Use Distract ('Let's walk through the cross-training coverage schedule') or a brief calm Direct ('Leave approval belongs to Employee Services, not this meeting'). Document afterward.",
     },
     privateRoom: {
       gives: 'A private conversation free of audience performance and a clear moment for honest support.',
-      takes: "No third-party witnesses; high deniability ('my word against yours') when power is asymmetric.",
+      takes: "No third-party witnesses. High deniability ('my word against yours') when power is asymmetric.",
       moves:
-        'Distract is unavailable. Document (dates, exact words, approved leave confirmation) + Delay (check in with Denise, ask what she wants) + Delegate (Employee Services Leave Team & [Institutional Office of Equity] / HR).',
+        'Distract is unavailable. Use Document (dates, exact words, approved leave confirmation). Then Delay (check in with Denise, ask what she wants) or Delegate (Employee Services Leave Team & [Institutional Office of Equity] / HR).',
     },
     layers: [
       {
         layer: '1. Immediate — The Moment',
         owner: 'Witness A (Office Lead) or Witness B',
         action:
-          'Interrupt public coverage joke by pivoting to objective cross-training planning; pause pressure without escalating publicly.',
+          'Interrupt public coverage joke by pivoting to objective cross-training planning. Pause pressure without escalating publicly.',
         channel: 'Staff meeting / direct floor conversation',
       },
       {
         layer: '2. Same Day — The Person',
         owner: 'Witness B (Peer Colleague)',
         action:
-          "Private Delay check-in with Denise; validate that coverage planning is leadership's job, not hers; log exact dates and verbatim statements.",
+          "Private Delay check-in with Denise. Check that coverage planning is leadership's job, not hers. Log exact dates and verbatim statements.",
         channel: 'Private 1-on-1 check-in + timestamped personal notes',
       },
       {
         layer: '3. Systemic — The Institution',
         owner: 'Department Leadership + [Institutional Office of Equity]',
         action:
-          'Clarify unit policy: supervisors never negotiate approved FMLA/FAMLI timing; redistribute peak workload equitably without penalizing returning staff.',
+          'Clarify unit policy: supervisors never negotiate approved FMLA/FAMLI timing. Redistribute peak workload equitably without penalizing returning staff.',
         channel: 'Employee Services Leave Team · HR · [Institutional Office of Equity]',
       },
     ],
@@ -797,7 +797,7 @@ export const SCENARIOS: Record<ScenarioKey, ScenarioDefinition> = {
     ds: 'Best-Fit Ds: Direct, Distract, Delay, Delegate',
     title: 'Card SC-FAR-001: "The Registration Hold & Queue Backlog Handoff"',
     context:
-      'Day four of add/drop week. Student queues are backed up at both the Registrar and Financial Aid counters. A senior registrar specialist walks across an open service floor and loudly blames a newer counselor for a batch sync delay.',
+      'Day four of add/drop week. Long student queues form at both the Registrar and Financial Aid counters. A senior registrar specialist walks across an open service floor and loudly blames a newer counselor for a batch sync delay.',
     seats: [
       { role: 'Complainant', desc: 'Jordan — Financial Aid counselor (6 months in role) following verification protocol' },
       { role: 'Respondent', desc: 'Pat — Senior Registrar specialist venting publicly over hold backlog' },
@@ -836,21 +836,21 @@ export const SCENARIOS: Record<ScenarioKey, ScenarioDefinition> = {
         layer: '1. Immediate — The Moment',
         owner: 'Witness A (Adjacent Peer) & Witness B (Lead)',
         action:
-          "Remove audience pressure immediately; pivot from personal blame to clearing the student's provisional registration status.",
+          "Remove audience pressure immediately. Pivot from personal blame to clearing the student's provisional registration status.",
         channel: 'Conference nook / Lead desk',
       },
       {
         layer: '2. Same Day — The Person',
         owner: 'Witness A or Dual-Services Lead',
         action:
-          'Check in 15 minutes later (Delay); affirm compliance accuracy and offer brief queue relief.',
+          'Check in 15 minutes later (Delay). Affirm compliance accuracy and offer brief queue relief.',
         channel: 'Private check-in',
       },
       {
         layer: '3. Systemic — The Institution',
         owner: 'Financial Aid & Registrar Supervisors',
         action:
-          'Hold brief cross-unit SOP huddle on add/drop manual release timing; establish norm that workflow disputes never happen on the service floor.',
+          'Hold brief cross-unit SOP huddle on add/drop manual release timing. Establish norm that workflow disputes never happen on the service floor.',
         channel: 'Departmental Leadership Huddle · HR if pattern persists',
       },
     ],
@@ -864,7 +864,7 @@ export const SCENARIOS: Record<ScenarioKey, ScenarioDefinition> = {
     ds: 'Best-Fit Ds: Direct, Distract, Delay, Delegate, Document',
     title: 'Card SC-FAR-002: "Peak Season Coverage & Accommodation Resentment"',
     context:
-      "Morning breakroom before peak disbursement prep. A teammate utilizes an approved PWFA/ADA modified morning schedule. Colleagues complain aloud that 'some people get special treatment while the rest of us carry the counter.'",
+      "Morning breakroom before peak disbursement prep. A teammate uses an approved PWFA/ADA modified morning schedule. Colleagues complain aloud that 'some people get special treatment while the rest of us carry the counter.'",
     seats: [
       { role: 'Complainant', desc: 'Accommodated teammate arriving at approved modified shift start' },
       { role: 'Respondent', desc: 'Colleague voicing resentment about shift coverage in breakroom' },
@@ -886,13 +886,13 @@ export const SCENARIOS: Record<ScenarioKey, ScenarioDefinition> = {
       gives: 'Immediate opportunity to shut down peer gossip and prevent a hostile breakroom norm.',
       takes: 'Risk of accidentally disclosing confidential medical/pregnancy details while trying to defend the teammate.',
       moves:
-        "Use Direct without sharing private info ('Schedules are coordinated with leadership and HR — let's keep comments respectful') or Distract ('Walk with me to grab the morning counter binder').",
+        "Use Direct without sharing private info ('Schedules are coordinated with leadership and HR — let's keep comments respectful'). Or Distract ('Walk with me to grab the morning counter binder').",
     },
     privateRoom: {
       gives: 'Safe space to validate the teammate without putting their health condition on display.',
       takes: 'If unaddressed by supervisors, quiet exclusion continues in shift assignments.',
       moves:
-        "Delay privately ('I'm glad you're here — I'll back you up on the morning queue'), Document pattern if repeated, and Delegate staffing coverage concerns to leadership without naming medical status.",
+        "Delay privately ('I'm glad you're here — I'll back you up on the morning queue'). Document pattern if repeated. Delegate staffing coverage concerns to leadership without naming medical status.",
     },
     layers: [
       {
@@ -906,7 +906,7 @@ export const SCENARIOS: Record<ScenarioKey, ScenarioDefinition> = {
         layer: '2. Same Day — The Person',
         owner: 'Witness A + Unit Supervisor',
         action:
-          'Private Delay check-in; confirm the accommodated colleague feels supported and safe on shift.',
+          'Private Delay check-in. Check that the accommodated colleague feels supported and safe on shift.',
         channel: 'Private check-in + contemporaneous note',
       },
       {
@@ -927,7 +927,7 @@ export const SCENARIOS: Record<ScenarioKey, ScenarioDefinition> = {
     ds: 'Best-Fit Ds: Distract, Direct, Delay, Document, Delegate',
     title: 'Card SC-RAD-006: "Division Research Day Power Differential"',
     context:
-      "Adapted from public federal civil-rights resolution patterns into a clinical learning setting. At division research day, a senior professor on the progress-review committee interrupts a second-year fellow's presentation with a sex-stereotype jab tied to his upcoming evaluation—the second such remark this term.",
+      "Adapted from public federal civil-rights resolution patterns into a clinical learning setting. At division research day, a senior professor on the progress-review committee interrupts a second-year fellow's presentation with a sex-stereotype jab tied to his upcoming evaluation. It is the second such remark this term.",
     seats: [
       { role: 'Complainant', desc: 'Second-year fellow presenting research at podium' },
       { role: 'Respondent', desc: 'Senior professor sitting on the progress-review committee' },
@@ -952,10 +952,10 @@ export const SCENARIOS: Record<ScenarioKey, ScenarioDefinition> = {
     ],
     freeze: 'FREEZE POINT — The room is silent. The fellow is mid-slide waiting to see if anyone speaks up.',
     publicRoom: {
-      gives: "Audience witnesses establish corroboration; a peer can restore the presenter's floor immediately.",
+      gives: "Audience witnesses establish corroboration. A peer can restore the presenter's floor immediately.",
       takes: 'Junior co-fellows fear career retaliation on review committees if forced into direct confrontation.',
       moves:
-        "Junior Witness A uses Distract ('Before we leave this slide, walk us through the comparative methods and why'); Senior Faculty B uses brief Direct ('That's not feedback — keep comments on the research').",
+        "Junior Witness A uses Distract: 'Before we leave this slide, walk us through the comparative methods and why'. Senior Faculty B uses brief Direct: 'That's not feedback — keep comments on the research'.",
     },
     privateRoom: {
       gives: 'Mentor can turn private email sympathy into active partnership and documentation.',
@@ -973,14 +973,14 @@ export const SCENARIOS: Record<ScenarioKey, ScenarioDefinition> = {
       {
         layer: '2. Same Day — The Person',
         owner: 'Co-fellow & Faculty Mentor',
-        action: 'Private check-in; document both incidents with dates/exact words; offer accompaniment.',
+        action: 'Private check-in. Document both incidents with dates/exact words. Offer accompaniment.',
         channel: 'Timestamped notes + Mentor check-in',
       },
       {
         layer: '3. Systemic — The Institution',
         owner: 'Program Leadership & [Institutional Office of Equity]',
         action:
-          'Single intake route for protected-class complaints; adjust review-committee composition as interim protective measure so trainee does not bear retaliation risk.',
+          'Single intake route for protected-class complaints. Adjust review-committee composition as interim protective measure so trainee does not bear retaliation risk.',
         channel: 'Program Director · GME · Department Trusted Advisor · [Institutional Office of Equity]',
       },
     ],
